@@ -1,0 +1,9 @@
+﻿"Row Type",Action,"Keyword status","Campaign ID",Campaign,"Ad group ID","Ad group","Keyword ID",Keyword,Type,Label,"Default max. CPC","Max. CPV","Final URL","Mobile final URL","Final URL suffix","Tracking template","Custom parameter"
+Keyword,Add,Enabled,,"UberHost - Pesquisa",,"Hospital UFU",,"hospedagem perto do hospital de clínicas uberlândia","Phrase match",,,,,,,,
+Keyword,Add,Enabled,,"UberHost - Pesquisa",,"Hospital UFU",,"hospedagem acompanhante de paciente uberlândia","Phrase match",,,,,,,,
+Keyword,Add,Enabled,,"UberHost - Pesquisa",,"Hospital UFU",,"hospedagem perto hospital de clinicas ufu","Exact match",,,,,,,,
+Keyword,Add,Enabled,,"UberHost - Pesquisa",,"Hospital UMC",,"hospedagem perto hospital umc uberlândia","Phrase match",,,,,,,,
+Keyword,Add,Enabled,,"UberHost - Pesquisa",,"Hospital UMC",,"hospedagem perto hospital umc","Exact match",,,,,,,,
+Keyword,Add,Enabled,,"UberHost - Pesquisa",,Temporada,,"apartamento temporada uberlândia","Phrase match",,,,,,,,
+Keyword,Add,Enabled,,"UberHost - Pesquisa",,Temporada,,"flat por temporada uberlândia","Phrase match",,,,,,,,
+Keyword,Add,Enabled,,"UberHost - Pesquisa",,Temporada,,"apartamento por temporada uberlandia","Exact match",,,,,,,,
